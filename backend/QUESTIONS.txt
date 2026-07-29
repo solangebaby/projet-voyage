@@ -1,0 +1,28 @@
+::::::::::::::::::::::::::
+:: QUESTIONS            ::
+::::::::::::::::::::::::::
+
+:::::::::::::::::
+:: TABLES TRIPS::
+!::::::::::::::::
+
+1- la table Trips quand on définis un trajets il dois avoir departure_date 
+? ou alors on ne doit pas définir la date du trajet (sa c'est l'de puis la section routes quand on est connecter comme admin de la plate forme doit il pouvoir définir les trajets)?
+2- Elle doit avoir trip_date ? quand on update sa demande trip_date.?
+La vue ne propose pas ces options
+
+::::::::::::::::::
+:: TABLES BUSES:::
+::::::::::::::::::
+
+1- La table Bus dois avoir le prix ?la vue ne propose pas de définir un prix quand on ajoute un bus
+Regardes bien cette tables tu me dis 
+
+
+
+Soigne l'encodage de l'export csv
+
+
+
+Pour le commentaire du client le CommentController a une fonction store est ce la que le client créer sont commentaire?
+
