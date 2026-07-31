@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 import toast from "react-hot-toast";
-import { useConfirm } from "../components/ConfirmDialog";
+import { useConfirm } from "../ConfirmDialog";
 import {
   Calendar,
   Plus,
@@ -83,7 +83,7 @@ const VoyageManagement = () => {
   const fetchDepartureAgencies = async (cityId: string) => {
     try {
       const response = await axios.get(
-        `http://localhost:8001/api/agencies?destination_id=${cityId}`,
+        `http://localhost:8001/api/agency/agencies?destination_id=${cityId}`,
       );
       if (response.data.success) {
         setDepartureAgencies(response.data.data);
@@ -96,7 +96,7 @@ const VoyageManagement = () => {
   const fetchArrivalAgencies = async (cityId: string) => {
     try {
       const response = await axios.get(
-        `http://localhost:8001/api/agencies?destination_id=${cityId}`,
+        `http://localhost:8001/api/agency/agencies?destination_id=${cityId}`,
       );
       if (response.data.success) {
         setArrivalAgencies(response.data.data);
@@ -115,9 +115,12 @@ const VoyageManagement = () => {
   const fetchVoyages = async () => {
     try {
       setLoading(true);
-      const response = await axios.get("http://localhost:8001/api/voyages", {
-        headers: { Authorization: `Bearer ${token}` },
-      });
+      const response = await axios.get(
+        "http://localhost:8001/api/agency/voyages",
+        {
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
       if (response.data.success) {
         setVoyages(response.data.data);
       }
@@ -130,9 +133,12 @@ const VoyageManagement = () => {
 
   const fetchCities = async () => {
     try {
-      const response = await axios.get("http://localhost:8001/api/cities", {
-        headers: { Authorization: `Bearer ${token}` },
-      });
+      const response = await axios.get(
+        "http://localhost:8001/api/agency/cities",
+        {
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
       if (response.data.success) {
         setCities(response.data.data);
       }
@@ -141,9 +147,12 @@ const VoyageManagement = () => {
 
   const fetchRoutes = async () => {
     try {
-      const response = await axios.get("http://localhost:8001/api/routes", {
-        headers: { Authorization: `Bearer ${token}` },
-      });
+      const response = await axios.get(
+        "http://localhost:8001/api/agency/routes",
+        {
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
       if (response.data.success) {
         setRoutes(response.data.data);
       }
@@ -153,7 +162,7 @@ const VoyageManagement = () => {
   const fetchBuses = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8001/api/fleet/buses",
+        "http://localhost:8001/api/agency/fleet/buses",
         {
           headers: { Authorization: `Bearer ${token}` },
         },

@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 import toast from "react-hot-toast";
-import { useConfirm } from "../components/ConfirmDialog";
+import { useConfirm } from "../ConfirmDialog";
 import {
   Bus as BusIcon,
   Plus,
@@ -79,7 +79,7 @@ const BusFleetManagement = () => {
       );
 
       const response = await axios.get(
-        "http://localhost:8001/api/admin/fleet/buses",
+        "http://localhost:8001/api/agency/fleet/buses",
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -127,7 +127,7 @@ const BusFleetManagement = () => {
         // Update bus
         console.log("Updating bus:", editingBus.id);
         const response = await axios.put(
-          `http://localhost:8001/api/admin/fleet/buses/${editingBus.id}`,
+          `http://localhost:8001/api/agency/fleet/buses/${editingBus.id}`,
           formData,
           { headers: { Authorization: `Bearer ${token}` } },
         );
@@ -146,7 +146,7 @@ const BusFleetManagement = () => {
         // Create bus
         console.log("Creating new bus");
         const response = await axios.post(
-          "http://localhost:8001/api/admin/fleet/buses",
+          "http://localhost:8001/api/agency/fleet/buses",
           formData,
           { headers: { Authorization: `Bearer ${token}` } },
         );
@@ -203,7 +203,7 @@ const BusFleetManagement = () => {
 
     try {
       const response = await axios.delete(
-        `http://localhost:8001/api/admin/fleet/buses/${bus.id}`,
+        `http://localhost:8001/api/agency/fleet/buses/${bus.id}`,
         { headers: { Authorization: `Bearer ${token}` } },
       );
 
@@ -332,7 +332,7 @@ const BusFleetManagement = () => {
                   className="flex-1 flex items-center justify-center gap-1 px-2 py-2 bg-purple-500 text-white rounded-lg hover:bg-purple-600 transition text-sm"
                 >
                   <Armchair size={16} />
-                  {t("admin.buses.seats")}
+                  {t("dashboard.user.seat")}
                 </button>
                 <button
                   onClick={() => handleEdit(bus)}

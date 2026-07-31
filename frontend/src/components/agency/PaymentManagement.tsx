@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import toast from "react-hot-toast";
-import api from "../services/api";
-import { useConfirm } from "../components/ConfirmDialog";
+import api from "../../services/api";
+import { useConfirm } from "../ConfirmDialog";
 import {
   MagnifyingGlass,
   CreditCard,

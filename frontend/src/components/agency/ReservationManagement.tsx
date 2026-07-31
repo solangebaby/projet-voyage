@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import toast from "react-hot-toast";
-import api from "../services/api";
-import { useConfirm } from "../components/ConfirmDialog";
+import api from "../../services/api";
+import { useConfirm } from "../ConfirmDialog";
 import {
   MagnifyingGlass,
   Calendar,
@@ -71,6 +71,7 @@ const ReservationManagement = () => {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = response.data.data || [];
+      console.log("reservation reçus : ", data.data);
       setReservations(data);
       setStats({
         total: data.length,
@@ -418,7 +419,8 @@ const ReservationManagement = () => {
                       </span>
                     </td>
                     <td className="px-6 py-4 font-bold text-dark text-sm">
-                      {r.total_price.toLocaleString()}{" "}
+                      {r.total_price ? r.total_price.toLocaleString() : "0"}{" "}
+                      {""}
                       <span className="text-xs font-normal text-neutral-400">
                         FCFA
                       </span>

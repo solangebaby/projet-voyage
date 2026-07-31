@@ -9,6 +9,7 @@ use App\Models\Destination;
 use App\Models\Reservation;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Validator;
 
 class AgencyTripController extends Controller
@@ -24,6 +25,7 @@ class AgencyTripController extends Controller
     public function index(Request $request)
     {
         $agency = $this->getAgency();
+        Log::info("donner agence ", [$agency]);
         if (!$agency) return response()->json(['message' => 'Agence introuvable'], 404);
 
         $query = Trip::with(['bus', 'departure', 'destination', 'departureAgency', 'arrivalAgency'])
@@ -178,10 +180,13 @@ class AgencyTripController extends Controller
      */
     public function passengers(string $id)
     {
+        Log::info("arriver ici okay");
         $agency = $this->getAgency();
+        Log::info("donner agence ", $agency);
         if (!$agency) return response()->json(['message' => 'Agence introuvable'], 404);
 
         $trip = Trip::where('id', $id)->where('agency_id', $agency->id)->first();
+        Log::info("donner agence ", $trip);
         if (!$trip) return response()->json(['message' => 'Voyage introuvable'], 404);
 
         $reservations = Reservation::with(['payment', 'ticket'])

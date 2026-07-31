@@ -77,19 +77,19 @@
     "travelerDashboard": "Mon Espace"
   },
   "hero": {
-      "title": "Les meilleures destinations à travers le Cameroun",
-  "subtitle": "Trouvez et réservez vos billets de bus en quelques clics",
-  "searchPlaceholder": "Où voulez-vous aller ?",
-  "searchButton": "Rechercher",
-  "searchBtn": "Rechercher",
-  "departure": "Départ",
-  "destination": "Destination",
-  "date": "Date de voyage",
-  "selectDeparture": "Ville de départ",
-  "selectArrival": "Ville d'arrivée",
-  "selectValidDate": "Veuillez choisir une date valide",
-  "differentCities": "Les villes de départ et d'arrivée doivent être différentes",
-  "noCitiesLoaded": "Impossible de charger les villes disponibles"
+    "title": "Les meilleures destinations à travers le Cameroun",
+    "subtitle": "Trouvez et réservez vos billets de bus en quelques clics",
+    "searchPlaceholder": "Où voulez-vous aller ?",
+    "searchButton": "Rechercher",
+    "searchBtn": "Rechercher",
+    "departure": "Départ",
+    "destination": "Destination",
+    "date": "Date de voyage",
+    "selectDeparture": "Ville de départ",
+    "selectArrival": "Ville d'arrivée",
+    "selectValidDate": "Veuillez choisir une date valide",
+    "differentCities": "Les villes de départ et d'arrivée doivent être différentes",
+    "noCitiesLoaded": "Impossible de charger les villes disponibles"
   },
   "booking": {
     "seat": "place",
@@ -115,11 +115,11 @@
     "totalPrice": "Prix total",
     "originalPrice": "Prix original",
     "available": "Disponible",
-  "selected": "Sélectionné",
-  "occupied": "Occupé",
-  "totalSeats": "Total sièges",
-  "frontBus": "Avant du bus",
-  "seatSelected": "Siège {{seat}} sélectionné"
+    "selected": "Sélectionné",
+    "occupied": "Occupé",
+    "totalSeats": "Total sièges",
+    "frontBus": "Avant du bus",
+    "seatSelected": "Siège {{seat}} sélectionné"
   },
   "results": {
     "title": "Résultats de recherche",
@@ -134,24 +134,24 @@
     "arrival": "Arrivée",
     "duration": "Durée",
     "price": "Prix",
-     "tripsFound": "trajets trouvés pour votre voyage",
-  "noResultsDesc": "Il n'y a pas de bus disponible pour ce trajet actuellement.",
-  "changeDate": "Changer de date",
-  "company": "Compagnie",
-  "vip": "VIP Class",
-  "standard": "Standard",
-  "fare": "Tarif passager",
-  "full": "Complet"
+    "tripsFound": "trajets trouvés pour votre voyage",
+    "noResultsDesc": "Il n'y a pas de bus disponible pour ce trajet actuellement.",
+    "changeDate": "Changer de date",
+    "company": "Compagnie",
+    "vip": "VIP Class",
+    "standard": "Standard",
+    "fare": "Tarif passager",
+    "full": "Complet"
   },
   "ticket": {
     "tickets": "Tickets",
-  "ticket": "Ticket",
-  "multipleSeats": "Sièges sélectionnés",
-  "downloadAll": "Tout télécharger",
-  "generating": "Génération de votre billet...",
-  "downloaded": "Ticket téléchargé !",
-  "saveAccount": "Sauvegardez votre ticket",
-  "saveAccountDesc": "Créez un mot de passe pour accéder à vos tickets depuis votre espace voyageur",
+    "ticket": "Ticket",
+    "multipleSeats": "Sièges sélectionnés",
+    "downloadAll": "Tout télécharger",
+    "generating": "Génération de votre billet...",
+    "downloaded": "Ticket téléchargé !",
+    "saveAccount": "Sauvegardez votre ticket",
+    "saveAccountDesc": "Créez un mot de passe pour accéder à vos tickets depuis votre espace voyageur",
     "title": "Mon Ticket",
     "ticketNumber": "N° Ticket",
     "downloadPDF": "Télécharger PDF",
@@ -221,7 +221,12 @@
       "overview": "Vue d'ensemble",
       "trips": "Mes Voyages",
       "passengers": "Passagers",
+      "bus": "Gestion de Bus",
+      "reservation": "Réservations",
+      "tarif":"Taif",
+      "payement":"Gestion du paiement",
       "commercial": "Commercial",
+      "voyage": "Gestion des voyages",
       "profile": "Profil",
       "online": "En ligne"
     },
@@ -480,10 +485,9 @@
     "terms": "Conditions générales"
   },
   "auth": {
-    
-"passwordMin": "Minimum 6 caractères",
-  "passwordMismatch": "Les mots de passe ne correspondent pas",
-  "accountActivated": "Compte activé avec succès !",
+    "passwordMin": "Minimum 6 caractères",
+    "passwordMismatch": "Les mots de passe ne correspondent pas",
+    "accountActivated": "Compte activé avec succès !",
     "login": "Connexion",
     "register": "Inscription",
     "email": "Email",
@@ -501,7 +505,7 @@
     "loginFailed": "Email ou mot de passe incorrect",
     "logoutSuccess": "Déconnexion réussie"
   },
-  "admin": {
+  "agence": {
     "buses": {
       "title": "Gestion de la flotte",
       "addBus": "Ajouter un bus",
@@ -534,7 +538,7 @@
   },
   "confirmation": {
     "later": "Plus tard",
-  "reservationId": "N° Réservation",
+    "reservationId": "N° Réservation",
     "title": "Réservation confirmée",
     "subtitle": "Votre réservation a été effectuée avec succès",
     "reservation N° ": "N° Réservation",
@@ -546,12 +550,12 @@
     "minutes": "minutes"
   },
   "payment": {
-     "detail": "Détail",
-     "chooseOperator": "Choisissez votre opérateur mobile money",
-  "phoneHint": "Entrez votre numéro avec l'indicatif 237",
-  "wrongOperator": "Ce numéro ne correspond pas à l'opérateur {{operator}}",
-  "checkPhone": "Vérifiez votre téléphone et validez la demande de paiement",
-  "itinerary": "Itinéraire",
+    "detail": "Détail",
+    "chooseOperator": "Choisissez votre opérateur mobile money",
+    "phoneHint": "Entrez votre numéro avec l'indicatif 237",
+    "wrongOperator": "Ce numéro ne correspond pas à l'opérateur {{operator}}",
+    "checkPhone": "Vérifiez votre téléphone et validez la demande de paiement",
+    "itinerary": "Itinéraire",
     "title": "Paiement sécurisé",
     "amount": "Montant à payer",
     "method": "Méthode de paiement",

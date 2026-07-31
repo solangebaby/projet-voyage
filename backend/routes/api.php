@@ -78,6 +78,24 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::get('/profile', [AgencyController::class, 'profile']);
         Route::get('/trips', [App\Http\Controllers\AgencyTripController::class, 'index']);
         Route::post('/trips', [App\Http\Controllers\AgencyTripController::class, 'store']);
+        //route de l'ajouce new
+        Route::get('/fleet/buses', [BusController::class, 'index']);
+        Route::post('/fleet/buses', [BusController::class, 'store']);
+        Route::put('/fleet/buses/{id}', [BusController::class, 'update']);
+        Route::delete('/fleet/buses/{id}', [BusController::class, 'destroy']);
+
+         Route::get('/tariffs', [TarifController::class, 'index']);
+        Route::get('/tariffs/{id}', [TarifController::class, 'show']);
+        Route::post('/tariffs', [TarifController::class, 'store']);
+        Route::put('/tariffs/{id}', [TarifController::class, 'update']);
+        Route::delete('/tariffs/{id}', [TarifController::class, 'destroy']);
+
+         Route::get('/cities', [CityManagementController::class, 'index']);
+        Route::post('/cities', [CityManagementController::class, 'store']);
+        Route::put('/cities/{id}', [CityManagementController::class, 'update']);
+        Route::delete('/cities/{id}', [CityManagementController::class, 'destroy']);
+
+        // fin
         Route::put('/trips/{id}', [App\Http\Controllers\AgencyTripController::class, 'update']);
         Route::post('/trips/{id}/submit', [App\Http\Controllers\AgencyTripController::class, 'submit']);
         Route::post('/trips/{id}/cancel', [App\Http\Controllers\AgencyTripController::class, 'cancel']);
@@ -85,6 +103,8 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::get('/trips/{id}/passengers', [App\Http\Controllers\AgencyTripController::class, 'passengers']);
         Route::get('/buses', [App\Http\Controllers\AgencyTripController::class, 'buses']);
         Route::get('/payments', [PaymentController::class, 'agencyPayments']);
+        Route::get('/payments/{id}/verify', [PaymentController::class, 'verify']);
+        Route::get('/payments/{id}/refund', [PaymentController::class, 'refund']);
         Route::get('/promotions', [App\Http\Controllers\PromotionController::class, 'index']);
         Route::post('/promotions', [App\Http\Controllers\PromotionController::class, 'store']);
         Route::put('/promotions/{id}', [App\Http\Controllers\PromotionController::class, 'update']);
@@ -115,17 +135,7 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::post('/trips/{id}/approve', [App\Http\Controllers\TripValidationController::class, 'approve']);
         Route::post('/trips/{id}/reject', [App\Http\Controllers\TripValidationController::class, 'reject']);
 
-        Route::get('/tariffs', [TarifController::class, 'index']);
-        Route::get('/tariffs/{id}', [TarifController::class, 'show']);
-        Route::post('/tariffs', [TarifController::class, 'store']);
-        Route::put('/tariffs/{id}', [TarifController::class, 'update']);
-        Route::delete('/tariffs/{id}', [TarifController::class, 'destroy']);
-
-        Route::get('/cities', [CityManagementController::class, 'index']);
-        Route::post('/cities', [CityManagementController::class, 'store']);
-        Route::put('/cities/{id}', [CityManagementController::class, 'update']);
-        Route::delete('/cities/{id}', [CityManagementController::class, 'destroy']);
-
+       
         // Route::get('/routes', [App\Http\Controllers\RouteManagementController::class, 'index']);
         // Route::post('/routes', [App\Http\Controllers\RouteManagementController::class, 'store']);
         // Route::put('/routes/{id}', [App\Http\Controllers\RouteManagementController::class, 'update']);
@@ -142,10 +152,7 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::get('/disputes/{id}', [App\Http\Controllers\DisputeController::class, 'show']);
         Route::put('/disputes/{id}', [App\Http\Controllers\DisputeController::class, 'update']);
 
-        Route::get('/fleet/buses', [BusController::class, 'index']);
-        Route::post('/fleet/buses', [BusController::class, 'store']);
-        Route::put('/fleet/buses/{id}', [BusController::class, 'update']);
-        Route::delete('/fleet/buses/{id}', [BusController::class, 'destroy']);
+        
 
         Route::put('/comments/{id}/status', [App\Http\Controllers\CommentController::class, 'updateStatus']);
         Route::delete('/comments/{id}', [App\Http\Controllers\CommentController::class, 'destroy']);
